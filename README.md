@@ -86,6 +86,7 @@ Tools that attack your agent before someone else does, and benchmarks that measu
 
 Original write-ups of attacks on agents and the tools around them.
 
+- [MCP config study](https://github.com/nofly-org/mcp-config-study) - What 9,411 public repos run through their MCP configs: unpinned servers, hijacked and look-alike packages, invented package names, committed tokens and hidden comments in rules files. Data and scripts included.
 - [Amazon Q Developer extension compromise](https://aws.amazon.com/security/security-bulletins/AWS-2025-015/) - AWS bulletin on code injected into version 1.84.0 of the VS Code extension to call the Q Developer CLI; it shipped but failed to run.
 - [CurXecute (CVE-2025-54135)](https://nvd.nist.gov/vuln/detail/CVE-2025-54135) - A prompt injection could make Cursor's agent add a server to its MCP config, and the server's command ran even if the user rejected the edit; fixed in Cursor 1.3.
 - [GitHub MCP exploited](https://invariantlabs.ai/blog/mcp-github-vulnerability) - A malicious public issue hijacks an agent using the GitHub MCP server into leaking data from private repositories.
