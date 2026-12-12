@@ -37,6 +37,7 @@ Static scanners for MCP servers, agent skills and agent workflows.
 
 - [Agent Scan](https://github.com/snyk/agent-scan) - Scans AI agents, MCP servers and agent skills for tool poisoning, prompt injection and other risks; formerly Invariant's mcp-scan.
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar) - Maps an agentic workflow's agents, tools and MCP servers from its source code and reports security risks.
+- [ClawGuard](https://github.com/ApatheticMioz/clawguard) - Zero-dependency CLI that audits agent harness configs, MCP server definitions and SKILL.md files on disk against 19 rules derived from 2026 incidents, with CI drift gating and SARIF output.
 - [MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) - Cisco's scanner for threats in MCP servers and their tools.
 - [Ramparts](https://github.com/highflame-ai/ramparts) - Scans MCP servers and skills for indirect attack vectors and configuration vulnerabilities.
 - [Skill Scanner](https://github.com/cisco-ai-defense/skill-scanner) - Cisco's security scanner for agent skills.
