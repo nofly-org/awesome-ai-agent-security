@@ -13,3 +13,11 @@ Thanks for helping keep this list useful. To add, fix or remove an entry, open a
 - **Removing an entry?** Say why: a dead link, an archived project, or something better that replaces it.
 
 By contributing, you agree to release your contribution under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+## Show that you're listed
+
+If your project is on this list, you can add this badge to its README:
+
+```markdown
+[![Mentioned in Awesome AI Agent Security](https://awesome.re/mentioned-badge.svg)](https://github.com/nofly-org/awesome-ai-agent-security)
+```

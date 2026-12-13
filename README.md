@@ -111,4 +111,4 @@ Original write-ups of attacks on agents and the tools around them.
 
 ## Contributing
 
-Read the [contributing guidelines](contributing.md) before you open a pull request.
+Read the [contributing guidelines](contributing.md) before you open a pull request. Listed here? [Show it with a badge](contributing.md#show-that-youre-listed).
