@@ -6,7 +6,7 @@ AI agents read untrusted text and act on it with real permissions. They run comm
 list collects what helps you see, limit and test what they do. Every tool on it is maintained, and every attack
 write-up links to the original research. All links were checked in December 2026.
 
-Maintained by the NoFly team. NoFly is listed like any other tool, in alphabetical order and under the same rules.
+Maintained by the [NoFly](https://www.nofly.ai/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-agent-security&utm_content=maintainer) team. NoFly is listed like any other tool, in alphabetical order and under the same rules.
 Contributions are welcome.
 
 ## Contents
