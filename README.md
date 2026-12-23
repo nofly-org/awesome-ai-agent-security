@@ -25,6 +25,7 @@ Contributions are welcome.
 Tools that sit between an agent and what it can reach, and allow, block or record each action.
 
 - [agentgateway](https://github.com/agentgateway/agentgateway) - Proxy for MCP and agent-to-agent (A2A) traffic that adds authentication, authorization and observability.
+- [Beacon Firewall](https://github.com/Beaconfirewall/beacon) - Offline firewall for AI coding agents and MCP tools that checks each command or tool call before it runs and blocks .env leaks, rm -rf and prompt-injection-driven actions. (commercial)
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Runs MCP servers in isolated containers behind one gateway; ships as the `docker mcp` CLI plugin.
 - [Lasso MCP Gateway](https://github.com/lasso-security/mcp-gateway) - Plugin-based gateway in front of other MCP servers that can mask secrets and personal data in tool traffic.
 - [Leash](https://github.com/strongdm/leash) - Runs coding agents in a container, records their file and network activity, and enforces Cedar policies on it.
